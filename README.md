@@ -1,13 +1,11 @@
-[![MCP Scorecard: 90/100](https://img.shields.io/badge/proofof.ai-90%2F100-5b21b6)](https://proofof.ai/scorecard/meok-cra-annex-iv-classifier-mcp.html)
 
 # Meok Cra Annex Iv Classifier MCP
 
 [![MEOK AI Labs](https://img.shields.io/badge/MEOK-AI%20Labs-667eea)](https://meok.ai)
-[![EU AI Act](https://img.shields.io/badge/EU%20AI%20Act-Compliant-22c55e)](https://councilof.ai)
+[![CSOAI — Measurement, not certification](https://img.shields.io/badge/CSOAI-Measurement%2C%20not%20certification-16a34a)](https://councilof.ai/board/)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PyPI](https://img.shields.io/badge/PyPI-Install-3775a9)](https://pypi.org/project/meok_cra_annex_iv_classifier_mcp/)
 [![PyPI](https://img.shields.io/pypi/v/meok-cra-annex-iv-classifier-mcp)](https://pypi.org/project/meok-cra-annex-iv-classifier-mcp/) [![Python](https://img.shields.io/pypi/pyversions/meok-cra-annex-iv-classifier-mcp)](https://pypi.org/project/meok-cra-annex-iv-classifier-mcp/)
-
 
 **EU Cyber Resilience Act product classifier — Annex III + Annex IV designations + Annex I requirements audit + signed certificates.**
 
@@ -119,8 +117,6 @@ Free tier: 10 calls/day per MCP. Pro tier (£79/mo): unlimited + cryptographical
 > Verify any signed report at <https://meok.ai/verify>.
 
 <!-- BUY-LADDER:END -->
-
-
 
 ## Configuration
 
