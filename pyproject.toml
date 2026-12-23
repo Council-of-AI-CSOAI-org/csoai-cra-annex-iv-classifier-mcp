@@ -16,7 +16,7 @@ dependencies = ["mcp>=1.0.0"]
 
 [project.urls]
 Homepage = "https://csoai.org"
-Repository = "https://github.com/CSOAI-ORG/meok-cra-annex-iv-classifier-mcp"
+Repository = "https://github.com/Council-of-AI-CSOAI-org/csoai-cra-annex-iv-classifier-mcp"
 
 [tool.hatch.build.targets.wheel]
 packages = ["."]
